@@ -1,0 +1,8 @@
+TANGERANG FLOODMAP
+Buka index.html di Chrome/Edge atau unggah seluruh isi folder ke GitHub Pages.
+Peta dasar memerlukan internet. Data tematik tersimpan lokal.
+Sumber titik: atribut Kajian Dinas Pekerjaan Umum & Penataan Ruang; tanggal 20 Maret 2018.
+Lengkapi tautan geoportal asli dan tahun layer lain.
+Overlay dihitung dengan Shapely dari irisan jaringan jalan dan gabungan kawasan banjir yang dibatasi wilayah kota, panjang EPSG:32748; hasil tersimpan di data/OverlayJalanBanjir.js.
+Bukan peta banjir real-time.
+Edit index.html menggunakan Notepad++.
